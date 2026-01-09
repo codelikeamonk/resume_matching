@@ -1,2 +1,1 @@
-# resume_matching
-AI Powered Resume Matching Platform 
+# AI Powered Resume Matching Platform 
